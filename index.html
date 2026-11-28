@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow Edit — Curated Beauty & Skincare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo">Glow<span>Edit.</span></a>
+      
+      <nav class="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#quiz" class="nav-link">Skin Quiz</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="wishlist-badge" id="wishlist-header-btn" aria-label="Wishlist">
+          ♡ <span id="wishlist-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HOME / HERO SECTION -->
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <span class="hero-tag">NEW SEASON EDIT • 2026</span>
+      <h1>Effortless Radiance, <em>Curated</em> For Your Skin.</h1>
+      <p>Clean, dermatologist-tested skincare and luminous makeup essentials designed to bring out your natural glow.</p>
+      <div class="hero-buttons">
+        <a href="#collection" class="btn-primary">Shop Collection</a>
+        <a href="#quiz" class="btn-outline">Take Skin Quiz</a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <div class="hero-card-visual">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="Glow Edit Skincare Collection" />
+        <div class="floating-badge">
+          <strong>100% Vegan</strong>
+          <span>Cruelty-Free Formula</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. COLLECTION SECTION -->
+  <section id="collection" class="collection-section">
+    <div class="section-header">
+      <span class="section-subtitle">OUR ESSENTIALS</span>
+      <h2>The Curated Collection</h2>
+      <p>Filter by category to find your daily routine staples.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="all">All Products</button>
+      <button class="filter-btn" data-category="skincare">Skincare</button>
+      <button class="filter-btn" data-category="makeup">Makeup</button>
+      <button class="filter-btn" data-category="serums">Serums</button>
+    </div>
+
+    <div id="product-grid" class="product-grid">
+      
+      <!-- Card 1 -->
+      <div class="product-card" data-category="serums" data-title="Dewdrop Hyaluronic Serum" data-price="$38.00" data-desc="Deeply hydrating multi-molecular hyaluronic acid serum with vitamin B5 for plump, glassy skin." data-img="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80">
+        <div class="card-img-box">
+          <span class="badge">Bestseller</span>
+          <button class="wishlist-btn" title="Add to Wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80" alt="Dewdrop Hyaluronic Serum">
+          <button class="quick-view-trigger">Quick View</button>
+        </div>
+        <div class="card-info">
+          <span class="category-label">Serums</span>
+          <h3>Dewdrop Hyaluronic Serum</h3>
+          <p class="price">$38.00</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="product-card" data-category="makeup" data-title="Velvet Rose Lip & Cheek Tint" data-price="$24.00" data-desc="Buildable, creamy botanical tint that melts seamlessly onto lips and cheeks for a flushed glow." data-img="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80">
+        <div class="card-img-box">
+          <button class="wishlist-btn" title="Add to Wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80" alt="Velvet Rose Lip & Cheek Tint">
+          <button class="quick-view-trigger">Quick View</button>
+        </div>
+        <div class="card-info">
+          <span class="category-label">Makeup</span>
+          <h3>Velvet Rose Lip & Cheek Tint</h3>
+          <p class="price">$24.00</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="product-card" data-category="skincare" data-title="Cloud Whip Barrier Cream" data-price="$44.00" data-desc="Rich ceramide and squalane moisturizer that repairs skin barrier without clogging pores." data-img="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80">
+        <div class="card-img-box">
+          <span class="badge">New</span>
+          <button class="wishlist-btn" title="Add to Wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80" alt="Cloud Whip Barrier Cream">
+          <button class="quick-view-trigger">Quick View</button>
+        </div>
+        <div class="card-info">
+          <span class="category-label">Skincare</span>
+          <h3>Cloud Whip Barrier Cream</h3>
+          <p class="price">$44.00</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="product-card" data-category="makeup" data-title="Luminous Silk Skin Tint" data-price="$36.00" data-desc="Breathable light-coverage serum foundation infused with niacinamide and SPF 30." data-img="https://images.unsplash.com/photo-1631730486572-226d1f595b68?auto=format&fit=crop&w=600&q=80">
+        <div class="card-img-box">
+          <button class="wishlist-btn" title="Add to Wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1631730486572-226d1f595b68?auto=format&fit=crop&w=600&q=80" alt="Luminous Silk Skin Tint">
+          <button class="quick-view-trigger">Quick View</button>
+        </div>
+        <div class="card-info">
+          <span class="category-label">Makeup</span>
+          <h3>Luminous Silk Skin Tint</h3>
+          <p class="price">$36.00</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="product-card" data-category="serums" data-title="Golden Hour Vitamin C Drops" data-price="$42.00" data-desc="15% stabilized Vitamin C + Ferulic acid to brighten dark spots and boost collagen." data-img="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80">
+        <div class="card-img-box">
+          <button class="wishlist-btn" title="Add to Wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Golden Hour Vitamin C Drops">
+          <button class="quick-view-trigger">Quick View</button>
+        </div>
+        <div class="card-info">
+          <span class="category-label">Serums</span>
+          <h3>Golden Hour Vitamin C Drops</h3>
+          <p class="price">$42.00</p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="product-card" data-category="skincare" data-title="Rosewater Calm Mist" data-price="$22.00" data-desc="Ultra-fine organic Damask rose hydrosol mist to refresh and soothe sensitive skin anytime." data-img="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80">
+        <div class="card-img-box">
+          <button class="wishlist-btn" title="Add to Wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" alt="Rosewater Calm Mist">
+          <button class="quick-view-trigger">Quick View</button>
+        </div>
+        <div class="card-info">
+          <span class="category-label">Skincare</span>
+          <h3>Rosewater Calm Mist</h3>
+          <p class="price">$22.00</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. SKIN QUIZ SECTION (#quiz, .quiz-option, #quiz-progress) -->
+  <section id="quiz" class="quiz-section">
+    <div class="quiz-container">
+      <div class="section-header">
+        <span class="section-subtitle">PERSONALIZED ROUTINE</span>
+        <h2>Find Your Glow Match</h2>
+        <p>Answer 3 quick questions to discover the formula tailored to your skin.</p>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="progress-wrapper">
+        <div class="progress-track">
+          <div id="quiz-progress" class="progress-fill" style="width: 33%;"></div>
+        </div>
+        <span id="quiz-step-text" class="step-label">Question 1 of 3</span>
+      </div>
+
+      <!-- Quiz Card -->
+      <div id="quiz-box" class="quiz-card">
+        <h3 id="quiz-question">How does your skin usually feel by midday?</h3>
+        <div id="quiz-options" class="quiz-options-grid">
+          <button class="quiz-option" data-value="dry">Tight, flaky, or craving moisture</button>
+          <button class="quiz-option" data-value="oily">Shiny all over, especially T-zone</button>
+          <button class="quiz-option" data-value="sensitive">Easily irritated, red, or reactive</button>
+          <button class="quiz-option" data-value="dull">Tired, uneven tone, needing radiance</button>
+        </div>
+      </div>
+
+      <!-- Quiz Result (Hidden initially) -->
+      <div id="quiz-result" class="quiz-result-card" style="display: none;">
+        <span class="hero-tag">YOUR PERFECT MATCH</span>
+        <h3 id="result-title">Dewdrop Hyaluronic Serum</h3>
+        <p id="result-desc">Based on your answers, your skin craves deep, weightless hydration to restore its natural bounce.</p>
+        <div class="result-actions">
+          <a href="#collection" id="result-shop-btn" class="btn-primary">Explore in Collection</a>
+          <button id="retake-quiz-btn" class="btn-outline">Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTACT SECTION (#contact-form, .error-msg) -->
+  <section id="contact" class="contact-section">
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <span class="section-subtitle">GET IN TOUCH</span>
+        <h2>We’d Love To Hear From You</h2>
+        <p>Have a question about ingredients, orders, or need personalized skincare advice? Drop us a note.</p>
+        
+        <div class="contact-details">
+          <div class="detail-item">
+            <strong>Studio</strong>
+            <span>42 Bloom Avenue, Suite 300, NY</span>
+          </div>
+          <div class="detail-item">
+            <strong>Email</strong>
+            <span>hello@glowedit.com</span>
+          </div>
+          <div class="detail-item">
+            <strong>Hours</strong>
+            <span>Mon – Fri, 9:00 AM – 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="contact-name">Full Name</label>
+          <input type="text" id="contact-name" placeholder="e.g. Ayesha Khan" />
+          <span class="error-msg" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Email Address</label>
+          <input type="email" id="contact-email" placeholder="you@example.com" />
+          <span class="error-msg" id="email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-topic">Topic</label>
+          <select id="contact-topic">
+            <option value="skincare">Skincare Consultation</option>
+            <option value="order">Order & Shipping</option>
+            <option value="collab">Press & Collaborations</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" rows="4" placeholder="Tell us about your skin goals..."></textarea>
+          <span class="error-msg" id="message-error"></span>
+        </div>
+
+        <button type="submit" class="btn-primary full-width">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 Glow Edit Beauty. All rights reserved.</p>
+  </footer>
+
+  <!-- QUICK VIEW MODAL (#quick-view-modal, .modal-close) -->
+  <div id="quick-view-modal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="Product Preview" />
+        <div class="modal-details">
+          <span id="modal-cat" class="category-label">Category</span>
+          <h3 id="modal-title">Product Title</h3>
+          <p id="modal-price" class="price">$0.00</p>
+          <p id="modal-desc" class="modal-description">Product description goes here.</p>
+          <button id="modal-wishlist-btn" class="btn-primary">Add to Wishlist ♡</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION (#toast) -->
+  <div id="toast" class="toast">Notification message</div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
